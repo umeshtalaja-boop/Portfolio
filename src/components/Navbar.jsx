@@ -18,7 +18,16 @@ export default function Navbar() {
   const hasResume = Boolean(siteConfig.resumePath)
 
   useEffect(() => {
-    const onScroll = () => setCompact(window.scrollY > 40)
+    let ticking = false
+    const onScroll = () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          setCompact(window.scrollY > 40)
+          ticking = false
+        })
+        ticking = true
+      }
+    }
     window.addEventListener("scroll", onScroll, { passive: true })
     return () => window.removeEventListener("scroll", onScroll)
   }, [])

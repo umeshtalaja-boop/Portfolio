@@ -57,6 +57,15 @@ export default function CosmicBackground() {
       { r: 180, g: 215, b: 255 }, // ice blue
     ]
 
+    let isRunning = false
+
+    function startLoop() {
+      if (!isRunning) {
+        isRunning = true
+        animId = requestAnimationFrame(render)
+      }
+    }
+
     function spawnComet() {
       if (reduceMotion) return
 
@@ -89,8 +98,10 @@ export default function CosmicBackground() {
         maxLife,
       })
 
+      startLoop()
+
       // Next comet spawns at unpredictable random intervals (1.2s to 4.5s)
-      const nextDelay = 1200 + Math.random() * 3300
+      const nextDelay = 1400 + Math.random() * 3200
       timeoutId = setTimeout(spawnComet, nextDelay)
     }
 
@@ -98,6 +109,12 @@ export default function CosmicBackground() {
     timeoutId = setTimeout(spawnComet, 800)
 
     function render() {
+      if (comets.length === 0) {
+        ctx.clearRect(0, 0, width, height)
+        isRunning = false
+        return
+      }
+
       ctx.clearRect(0, 0, width, height)
 
       for (let i = comets.length - 1; i >= 0; i--) {
@@ -142,14 +159,17 @@ export default function CosmicBackground() {
         ctx.lineCap = "round"
         ctx.stroke()
 
-        // Draw blazing comet nucleus head with subtle glow
+        // Draw outer aura without expensive shadowBlur
+        ctx.beginPath()
+        ctx.arc(c.x, c.y, c.radius * 2.5, 0, Math.PI * 2)
+        ctx.fillStyle = `rgba(${c.color.r}, ${c.color.g}, ${c.color.b}, ${opacity * 0.35})`
+        ctx.fill()
+
+        // Draw blazing comet nucleus head
         ctx.beginPath()
         ctx.arc(c.x, c.y, c.radius, 0, Math.PI * 2)
         ctx.fillStyle = `rgba(255, 255, 255, ${opacity})`
-        ctx.shadowColor = `rgb(${c.color.r}, ${c.color.g}, ${c.color.b})`
-        ctx.shadowBlur = 8
         ctx.fill()
-        ctx.shadowBlur = 0 // reset shadow for performance
 
         // Remove comet if lifespan is exceeded or out of bounds
         if (

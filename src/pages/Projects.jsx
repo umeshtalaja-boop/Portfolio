@@ -34,7 +34,7 @@ export default function Projects() {
             A little of what I build.
           </>
         }
-        copy="From trading systems and AI-powered tools to machine learning experiments, these projects reflect how I think, build, and solve problems."
+        copy="From scalable software platforms to LLM fine-tuning and machine learning models, these projects reflect how I think, build, and solve problems."
       />
       <section className="projects-content shell">
         <div className="project-toolbar project-toolbar-list">

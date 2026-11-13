@@ -33,8 +33,8 @@ export default function Footer() {
             LB
           </Link>
           <p>
-            {profile.name} · Software engineering, backend systems, and
-            intelligent applications.
+            {profile.name} · Software engineering, distributed backend systems, and
+            intelligent AI/ML applications.
           </p>
         </div>
         <div className="footer-nav">

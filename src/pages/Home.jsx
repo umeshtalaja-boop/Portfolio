@@ -20,6 +20,7 @@ export default function Home() {
             src={images.home}
             alt="Sunlight breaking over Earth’s curved horizon"
             fetchPriority="high"
+            decoding="async"
           />
         </motion.div>
         <div className="hero-shade" />
@@ -41,12 +42,12 @@ export default function Home() {
             <h1 className="hero-name-title">SMIT LIMBASIYA</h1>
             <div className="hero-specialty-badge">
               <span className="specialty-dot" aria-hidden="true" />
-              <span>BACKEND ENGINEERING</span>
+              <span>SOFTWARE ENGINEERING</span>
               <span className="specialty-sep" aria-hidden="true">·</span>
-              <span>GENERATIVE AI</span>
+              <span>AI / MACHINE LEARNING</span>
             </div>
             <h2 className="hero-statement">
-              From system architecture to <em>intelligent products.</em>
+              From system architecture to <em>intelligent AI/ML products.</em>
             </h2>
           </motion.div>
           <motion.p
@@ -55,7 +56,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.45, duration: 0.7 }}
           >
-            Focused on scalable architecture, intelligent automation, and turning emerging technologies into useful products.
+            Building high-performance software systems, deep learning pipelines, and applied AI/ML applications to solve complex real-world problems.
           </motion.p>
           <motion.div
             className="hero-actions"
@@ -86,8 +87,8 @@ export default function Home() {
             Useful software begins with a <em>well-understood problem.</em>
           </h2>
           <p>
-            I build scalable backend systems and intelligent AI applications.
-            My focus is on solving real-world problems through efficient engineering, GenerativeAI, and machine learning.
+            I build scalable software systems and applied AI/ML applications.
+            My focus is on solving real-world problems through rigorous engineering, distributed backend architecture, and machine learning.
           </p>
           <Link className="text-link" to="/about">
             Enter my orbit <MoveRight size={17} />
@@ -105,12 +106,11 @@ export default function Home() {
         </Reveal>
         <Reveal className="recent-summary-block">
           <p className="recent-intro-p">
-            A focused look into my latest engineering projects, combining applied
-            Generative AI, distributed backend systems, and database optimization:
+            A focused look into my latest engineering projects, combining software engineering, distributed systems, and applied AI/ML:
           </p>
 
           <div className="recent-points-list">
-            {projects.slice(0, 2).map((project, index) => (
+            {projects.slice(0, 3).map((project, index) => (
               <Link
                 key={project.id}
                 to={`/projects/${project.id}`}
@@ -148,7 +148,7 @@ export default function Home() {
       <section className="home-cta shell">
         <Reveal>
           <Eyebrow>Next coordinates</Eyebrow>
-          <h2>Have a software or AI problem worth solving together?</h2>
+          <h2>Have a software or AI/ML problem worth solving together?</h2>
           <MagneticLink to="/contact">Start a conversation</MagneticLink>
         </Reveal>
         <div className="orbit-mark" aria-hidden="true">

@@ -20,7 +20,7 @@ export default function Layout() {
       window.clearTimeout(transitionTimer.current)
       transitionTimer.current = window.setTimeout(
         () => setTransitionPath(null),
-        760,
+        420,
       )
     }
     previousPath.current = location.pathname
@@ -39,10 +39,10 @@ export default function Layout() {
         <motion.main
           className="route-stage"
           key={location.pathname}
-          initial={{ opacity: 0, scale: 1.008, filter: "blur(7px)" }}
-          animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-          exit={{ opacity: 0, scale: 0.992, filter: "blur(6px)" }}
-          transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -8 }}
+          transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
         >
           <Outlet />
         </motion.main>

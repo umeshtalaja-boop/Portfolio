@@ -16,28 +16,53 @@ export default function CursorEffect() {
     let targetY = ringY
     let frame
 
+    let isLooping = false
+
+    const render = () => {
+      const dx = targetX - ringX
+      const dy = targetY - ringY
+      ringX += dx * 0.18
+      ringY += dy * 0.18
+      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`
+
+      if (Math.abs(dx) > 0.15 || Math.abs(dy) > 0.15) {
+        frame = requestAnimationFrame(render)
+      } else {
+        isLooping = false
+      }
+    }
+
+    const startLoop = () => {
+      if (!isLooping) {
+        isLooping = true
+        frame = requestAnimationFrame(render)
+      }
+    }
+
     const move = (event) => {
       targetX = event.clientX
       targetY = event.clientY
       dot.style.transform = `translate3d(${targetX}px, ${targetY}px, 0)`
       glow.style.transform = `translate3d(${targetX}px, ${targetY}px, 0)`
-      const interactive = event.target.closest(
-        "a, button, input, textarea, [data-cursor]",
+      startLoop()
+    }
+
+    const onPointerOver = (event) => {
+      const interactive = Boolean(
+        event.target.closest("a, button, input, textarea, [data-cursor]"),
       )
-      ring.classList.toggle("cursor-active", Boolean(interactive))
-      dot.classList.toggle("cursor-active", Boolean(interactive))
+      ring.classList.toggle("cursor-active", interactive)
+      dot.classList.toggle("cursor-active", interactive)
     }
-    const render = () => {
-      ringX += (targetX - ringX) * 0.14
-      ringY += (targetY - ringY) * 0.14
-      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`
-      frame = requestAnimationFrame(render)
-    }
-    window.addEventListener("pointermove", move)
-    frame = requestAnimationFrame(render)
+
+    window.addEventListener("pointermove", move, { passive: true })
+    document.addEventListener("pointerover", onPointerOver, { passive: true })
+    startLoop()
+
     return () => {
       window.removeEventListener("pointermove", move)
-      cancelAnimationFrame(frame)
+      document.removeEventListener("pointerover", onPointerOver)
+      if (frame) cancelAnimationFrame(frame)
     }
   }, [])
 

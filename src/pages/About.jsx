@@ -12,18 +12,18 @@ import { Eyebrow, PageHeader, Reveal } from "../components/UI.jsx"
 const principles = [
   {
     icon: ServerCog,
-    title: "Backend Systems",
-    copy: "APIs, data models, distributed workflows, and scalable services.",
+    title: "Software & Systems",
+    copy: "APIs, data models, distributed workflows, and scalable backend services.",
   },
   {
     icon: BrainCircuit,
-    title: "Applied Intelligence",
-    copy: "Generative AI, machine learning, evaluation, and useful automation.",
+    title: "AI & Machine Learning",
+    copy: "LLM fine-tuning, Generative AI, deep learning, evaluation, and empirical ML models.",
   },
   {
     icon: Code2,
     title: "Problem Solving",
-    copy: "Algorithms and engineering fundamentals before unnecessary complexity.",
+    copy: "Algorithms, data structures, and engineering fundamentals before unnecessary complexity.",
   },
 ]
 
@@ -40,7 +40,7 @@ export default function About() {
             <em>Learning with intent.</em>
           </>
         }
-        copy={`${profile.name} is an ICT student at Dhirubhai Ambani University, focused on software engineering, backend systems, Generative AI, and machine learning.`}
+        copy={`${profile.name} is an ICT student at Dhirubhai Ambani University, focused on software engineering, distributed backend systems, Generative AI, and Machine Learning.`}
       />
 
       <section className="about-story shell">
@@ -50,16 +50,16 @@ export default function About() {
         <Reveal className="story-copy">
           <p className="large">
             I’m an Information and Communication Technology student who enjoys
-            turning real-world problems into dependable software.
+            turning real-world problems into dependable software and intelligent models.
           </p>
           <p>
-            My interests span backend architecture, distributed systems,
-            algorithmic problem-solving, Generative AI, machine learning, and
-            the evaluation required to make intelligent systems trustworthy.
+            My interests span software engineering, distributed systems,
+            algorithmic problem-solving, machine learning, and parameter-efficient
+            fine-tuning of LLMs.
           </p>
           <p>
-            I learn best by building: designing APIs, modeling data, testing
-            retrieval pipelines, training forecasting and reinforcement learning
+            I learn best by building: designing APIs, modeling data, fine-tuning
+            language models with QLoRA, training forecasting and reinforcement learning
             systems, and documenting what the evidence actually shows.
           </p>
         </Reveal>

@@ -1,3 +1,4 @@
+import { useRef } from "react"
 import { motion, useReducedMotion } from "framer-motion"
 import { ArrowUpRight } from "lucide-react"
 import { Link } from "react-router"
@@ -44,15 +45,26 @@ export function Reveal({ children, className = "", delay = 0 }) {
 
 export function MagneticLink({ to, children, variant = "primary" }) {
   const reduceMotion = useReducedMotion()
+  const rectRef = useRef(null)
+
+  function enter(event) {
+    if (reduceMotion) return
+    rectRef.current = event.currentTarget.getBoundingClientRect()
+  }
 
   function move(event) {
     if (reduceMotion) return
-    const node = event.currentTarget
-    const rect = node.getBoundingClientRect()
-    node.style.transform = `translate(${(event.clientX - rect.left - rect.width / 2) * 0.1}px, ${(event.clientY - rect.top - rect.height / 2) * 0.1}px)`
+    if (!rectRef.current) {
+      rectRef.current = event.currentTarget.getBoundingClientRect()
+    }
+    const rect = rectRef.current
+    const dx = (event.clientX - rect.left - rect.width / 2) * 0.1
+    const dy = (event.clientY - rect.top - rect.height / 2) * 0.1
+    event.currentTarget.style.transform = `translate3d(${dx}px, ${dy}px, 0)`
   }
 
   function reset(event) {
+    rectRef.current = null
     event.currentTarget.style.transform = ""
   }
 
@@ -60,6 +72,7 @@ export function MagneticLink({ to, children, variant = "primary" }) {
     <Link
       className={`action action-${variant}`}
       to={to}
+      onMouseEnter={enter}
       onMouseMove={move}
       onMouseLeave={reset}
       data-cursor="interactive"

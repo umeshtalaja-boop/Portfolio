@@ -1,28 +1,28 @@
 export const images = {
-  home: "https://images.unsplash.com/photo-1577438569227-4b3445c673cf?auto=format&fit=crop&w=2200&q=88",
-  moon: "https://images.unsplash.com/photo-1777195680778-f89d025251ac?auto=format&fit=crop&w=2200&q=88",
+  home: "https://images.unsplash.com/photo-1577438569227-4b3445c673cf?auto=format&fit=crop&w=1400&q=75",
+  moon: "https://images.unsplash.com/photo-1777195680778-f89d025251ac?auto=format&fit=crop&w=1400&q=75",
   eclipse:
-    "https://images.unsplash.com/photo-1529788295308-1eace6f67388?auto=format&fit=crop&w=2200&q=88",
+    "https://images.unsplash.com/photo-1529788295308-1eace6f67388?auto=format&fit=crop&w=1400&q=75",
   astronaut:
-    "https://images.unsplash.com/photo-1541873676-a18131494184?auto=format&fit=crop&w=1600&q=84",
+    "https://images.unsplash.com/photo-1541873676-a18131494184?auto=format&fit=crop&w=1200&q=75",
   galaxy:
-    "https://images.unsplash.com/photo-1706800696671-570820e7ff39?auto=format&fit=crop&w=1600&q=84",
+    "https://images.unsplash.com/photo-1706800696671-570820e7ff39?auto=format&fit=crop&w=1200&q=75",
   nebula:
-    "https://images.unsplash.com/photo-1708112292872-fd5612affa79?auto=format&fit=crop&w=1600&q=84",
+    "https://images.unsplash.com/photo-1708112292872-fd5612affa79?auto=format&fit=crop&w=1200&q=75",
   lunar:
-    "https://images.unsplash.com/photo-1777277539249-34020e857900?auto=format&fit=crop&w=1600&q=84",
+    "https://images.unsplash.com/photo-1777277539249-34020e857900?auto=format&fit=crop&w=1200&q=75",
   earth:
-    "https://images.unsplash.com/photo-1700159915592-004562ddcf6f?auto=format&fit=crop&w=1600&q=84",
+    "https://images.unsplash.com/photo-1700159915592-004562ddcf6f?auto=format&fit=crop&w=1200&q=75",
 }
 
 export const profile = {
   name: "Smit Limbasiya",
-  role: "ICT Student · Software & AI Developer",
+  role: "ICT Student · Software & AI/ML Engineer",
   location: "Gujarat, India",
   introduction:
-    "ICT student and developer focused on software engineering, backend systems, Generative AI, machine learning, and scalable applications.",
+    "ICT student and engineer focused on software engineering, distributed backend systems, Generative AI, and Machine Learning.",
   personalEmail: "smitlimbasiya24412@gmail.com",
-  phone: "+91 xxxxxxxxxx",
+  phone: "+91 6351943506",
 }
 
 export const contactConfig = {
@@ -66,6 +66,36 @@ export const projects = [
       "Public architecture includes async APIs, caching, vector retrieval, and observability dependencies",
     ],
     repository: "https://github.com/UTSKER/CapitalUp",
+    demo: null,
+    source: "Public repository verified",
+  },
+  {
+    id: "llama2-qlora-finetune",
+    title: "LLaMA-2 Fine-Tuning via QLoRA",
+    category: "AI / Machine Learning",
+    image: "/project-covers/llama2-qlora.svg",
+    description:
+      "A parameter-efficient fine-tuning (PEFT) pipeline adapting Meta's LLaMA-2 using 4-bit NormalFloat quantization (QLoRA) on consumer GPU hardware.",
+    detail:
+      "This project implements end-to-end Parameter-Efficient Fine-Tuning (PEFT) of Meta's LLaMA-2 using QLoRA. It integrates 4-bit NormalFloat (NF4) quantization via BitsAndBytes and injects low-rank trainable adapters (LoRA) into multi-head attention projection layers, cutting VRAM requirements from ~28GB down to under 10GB. The pipeline features supervised instruction fine-tuning using Hugging Face TRL (SFTTrainer), gradient accumulation, double quantization, paged optimizers, and post-training adapter merging for efficient evaluation and inference.",
+    technologies: [
+      "Python",
+      "PyTorch",
+      "Hugging Face",
+      "PEFT",
+      "QLoRA",
+      "BitsAndBytes",
+      "TRL",
+      "Transformers",
+    ],
+    highlights: [
+      "4-bit NF4 quantization with double quantization and paged AdamW to fit LLaMA-2 7B training within single GPU memory (<10GB VRAM)",
+      "Low-Rank Adaptation (LoRA) targeting key attention projection layers (q_proj, k_proj, v_proj, o_proj) with rank r=64 and alpha=16",
+      "Supervised instruction fine-tuning using TRL's SFTTrainer with dynamic sequence packing and gradient checkpointing",
+      "Integrated evaluation workflow tracking training loss convergence, perplexity, and prompt-generation outputs",
+      "Adapter merging and quantization-aware inference pipeline for standalone local deployment",
+    ],
+    repository: "https://github.com/SMIT-LIMBASIYA/llama2-qlora-finetune",
     demo: null,
     source: "Public repository verified",
   },
@@ -213,43 +243,43 @@ export const skillGroups = [
   },
   {
     number: "04",
-    title: "Generative AI",
+    title: "Generative AI & LLMs",
     items: [
-      "LLM integration",
-      "Prompt engineering",
-      "Gemini API",
+      "LLM Fine-Tuning",
+      "QLoRA / PEFT",
+      "Hugging Face",
       "LangChain",
       "LangGraph",
-      "RAG",
-      "Embeddings",
-      "Vector databases",
-      "RAG evaluation",
+      "RAG Pipelines",
+      "Vector Databases",
+      "Prompt Engineering",
     ],
   },
   {
     number: "05",
     title: "Machine Learning",
     items: [
+      "PyTorch",
       "Scikit-learn",
       "Pandas",
       "NumPy",
       "TensorFlow",
       "XGBoost",
-      "Feature engineering",
-      "Model evaluation",
-      "Time-series forecasting",
+      "Feature Engineering",
+      "Time-Series Forecasting",
+      "Model Evaluation",
     ],
   },
   {
     number: "06",
     title: "Deep Learning",
     items: [
-      "Neural networks",
-      "RNN",
-      "LSTM",
-      "GRU",
+      "Neural Networks",
       "Transformers",
-      "Reinforcement learning",
+      "BitsAndBytes (4-bit)",
+      "TRL / SFTTrainer",
+      "Reinforcement Learning (PPO)",
+      "LSTM / RNN",
     ],
   },
   {

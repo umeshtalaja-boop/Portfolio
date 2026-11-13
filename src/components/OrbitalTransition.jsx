@@ -19,35 +19,35 @@ export default function OrbitalTransition() {
     <motion.div
       className="route-transition"
       initial={{ opacity: 0 }}
-      animate={{ opacity: [0, 1, 1, 0] }}
-      transition={{ duration: 0.72, times: [0, 0.18, 0.58, 1] }}
+      animate={{ opacity: [0, 0.9, 0.9, 0] }}
+      transition={{ duration: 0.4, times: [0, 0.2, 0.7, 1] }}
       aria-hidden="true"
     >
       <motion.div
         className="warp-halo"
-        initial={{ scale: 0.72, opacity: 0 }}
-        animate={{ scale: [0.72, 1.15, 1.5], opacity: [0, 0.62, 0] }}
-        transition={{ duration: 0.72, ease: "easeOut" }}
+        initial={{ scale: 0.75, opacity: 0 }}
+        animate={{ scale: [0.75, 1.15, 1.4], opacity: [0, 0.5, 0] }}
+        transition={{ duration: 0.4, ease: "easeOut" }}
       />
       <div className="transition-system">
         <motion.div
           className="transition-orbit orbit-outer"
           animate={{ rotate: 360 }}
-          transition={{ duration: 0.72, ease: "easeInOut" }}
+          transition={{ duration: 0.4, ease: "easeInOut" }}
         >
           <i />
         </motion.div>
         <motion.div
           className="transition-orbit orbit-inner"
           animate={{ rotate: -300 }}
-          transition={{ duration: 0.72, ease: "easeInOut" }}
+          transition={{ duration: 0.4, ease: "easeInOut" }}
         >
           <i />
         </motion.div>
         <motion.div
           className="transition-planet"
-          animate={{ scale: [0.82, 1.08, 0.88] }}
-          transition={{ duration: 0.72, ease: "easeInOut" }}
+          animate={{ scale: [0.85, 1.05, 0.9] }}
+          transition={{ duration: 0.4, ease: "easeInOut" }}
         />
         <span className="orbit-particle particle-one" />
         <span className="orbit-particle particle-two" />

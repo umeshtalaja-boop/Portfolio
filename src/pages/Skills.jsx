@@ -33,7 +33,7 @@ export default function Skills() {
             <em>Behind What I Build.</em>
           </>
         }
-        copy="A practical toolkit spanning backend engineering, distributed data systems, applied machine learning, and Generative AI."
+        copy="A practical toolkit spanning software engineering, distributed backend systems, applied machine learning, and Generative AI."
       />
       <section className="skills-map shell">
         <div className="constellation" aria-hidden="true">
