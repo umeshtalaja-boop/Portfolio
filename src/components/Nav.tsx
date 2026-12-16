@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
-import DecryptedText from "./fx/DecryptedText";
+import Logo from "./Logo";
 import ResumeMenu from "./ResumeMenu";
 import { easeOut } from "../lib/ease";
 import { me } from "../data";
@@ -58,10 +58,10 @@ export default function Nav() {
       >
         <Link
           to="/"
-          className="font-display mr-3 text-2xl text-white italic"
+          className="mr-3 grid h-9 place-items-center px-1 text-white"
           aria-label={`${me.name}, home`}
         >
-          <DecryptedText text="Smit." />
+          <Logo className="h-6 w-auto transition-transform duration-300 hover:scale-110" />
         </Link>
         <nav className="hidden md:block" aria-label="Main">
           <ul className="flex text-sm" onPointerLeave={() => setHovered(null)}>

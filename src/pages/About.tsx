@@ -69,7 +69,6 @@ function Interests() {
           </motion.span>
         ))}
       </div>
-      <p className="mt-4 text-sm text-white/35">Drag them around.</p>
     </>
   );
 }
