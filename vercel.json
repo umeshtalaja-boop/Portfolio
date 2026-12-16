@@ -1,7 +1,26 @@
 {
+  "redirects": [
+    { "source": "/experience", "destination": "/education", "permanent": true },
+    {
+      "source": "/projects/llama2-qlora-finetune",
+      "destination": "/projects?open=llama2-qlora",
+      "permanent": true
+    },
+    {
+      "source": "/projects/uber-database",
+      "destination": "/projects?open=uber-db",
+      "permanent": true
+    },
+    { "source": "/projects/:id", "destination": "/projects?open=:id", "permanent": true },
+    {
+      "source": "/resume/Smit-Limbasiya-Resume.pdf",
+      "destination": "/resume/Smit_Limbasiya_Resume_Software_Engineering.pdf",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!assets|resume|project-covers|.*\\..*).*)",
+      "source": "/((?!assets/|resume/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Smit Limbasiya - Resume (AI and Machine Learning)</title>
+    <meta name="author" content="Smit Limbasiya" />
+    <link rel="stylesheet" href="resume.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Smit Limbasiya</h1>
+      <p class="contact">
+        <span>+91 6351943506</span><span class="sep">|</span
+        ><a href="mailto:smitlimbasiya24412@gmail.com">smitlimbasiya24412@gmail.com</a
+        ><span class="sep">|</span
+        ><a href="https://linkedin.com/in/smitlimbasiya">linkedin.com/in/smitlimbasiya</a
+        ><span class="sep">|</span
+        ><a href="https://github.com/SMIT-LIMBASIYA">github.com/SMIT-LIMBASIYA</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="profile">
+        B.Tech student in Information and Communication Technology at Dhirubhai Ambani University
+        with a strong interest in machine learning and Generative AI. Experienced in time-series
+        forecasting, reinforcement learning and LLM-powered applications, and in building the
+        backend systems that serve them. Focused on applying technical knowledge to solve
+        real-world problems.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row"><span class="title">Dhirubhai Ambani University</span><span>Gandhinagar, Gujarat</span></div>
+        <div class="row sub"><span>B.Tech in Information and Communication Technology</span><span>2023 – Present</span></div>
+      </div>
+      <div class="entry">
+        <div class="row"><span class="title">Aashadeep IIT (GHSEB)</span><span>Surat, Gujarat</span></div>
+        <div class="row sub"><span>Higher Secondary Education (Class XII)</span><span>2022 – 2023</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="title">NeuroRoute – Adaptive AI Inference Architecture for Chatbots</span>
+          <span class="links"
+            ><a href="https://neuroroute-api.smitlimbasiya.me/">Live</a
+            ><a href="https://github.com/SMIT-LIMBASIYA/NeuroRoute-Adaptive-AI-Inference-Architecture-for-a-Generic-Chatbot">GitHub</a></span
+          >
+        </div>
+        <div class="tech">Python, FastAPI, Redis, Qdrant, RAG, LLM Routing, Guardrails</div>
+        <ul>
+          <li>
+            <b>Overview:</b> Built an adaptive RAG chatbot in Python and FastAPI that sends each question
+            down the cheapest safe path (semantic cache, SQL lookup or document retrieval), answered
+            by one of three LLM tiers.
+          </li>
+          <li>
+            <b>Routing Architecture:</b> Designed an 8-stage pipeline with guardrails, a rule-first query
+            router, a Redis vector cache, user-scoped SQL templates and Qdrant retrieval with
+            reranking, running independent stages in parallel.
+          </li>
+          <li>
+            <b>Confidence &amp; Evaluation:</b> Scored answers on groundedness and coverage, escalating to a
+            stronger model below 0.70 confidence (max two retries); reached 1.00 Recall@5, 0.96 MRR and
+            100% route accuracy on a 35-question golden set, with 130+ unit tests.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">Smart Temple Management – Pilgrim Footfall Forecasting</span>
+          <span class="links"><a href="https://github.com/SMIT-LIMBASIYA/Smart-Temple-Management">GitHub</a></span>
+        </div>
+        <div class="tech">Python, Pandas, Scikit-learn, SARIMAX, XGBoost, LSTM</div>
+        <ul>
+          <li>
+            <b>ML Forecasting:</b> Engineered lag, rolling, seasonal, weather and festival features from
+            1,222 days of Tirumala footfall data and benchmarked 11 models (SARIMAX, XGBoost, LSTM,
+            GRU, Prophet) with walk-forward validation; residual-based safety buffers cut
+            under-prediction from 61.7% to 3.3%.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">Profit-Pilot – RL-Based Crypto Trading Optimization</span>
+          <span class="links"><a href="https://github.com/D-vyesh/Profit-Pilot">GitHub</a></span>
+        </div>
+        <div class="tech">Python, Pandas, NumPy, FinRL, PPO, LSTM, Gymnasium</div>
+        <ul>
+          <li>
+            <b>Reinforcement Learning:</b> Built a Python pipeline to clean and preprocess 420K+ Binance
+            OHLCV candles and trained a Recurrent PPO (LSTM) trading agent with risk-adjusted rewards,
+            achieving +7.8% test-set returns while reducing maximum drawdown.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">CapitalUP – AI-Powered Trading Assistant</span>
+          <span class="links"><a href="https://github.com/UTSKER/CapitalUp">GitHub</a></span>
+        </div>
+        <div class="tech">Python, LangChain, Qdrant, RAG, LLMs, LLM Evaluation</div>
+        <ul>
+          <li>
+            <b>RAG &amp; AI Safety:</b> Built a LangChain + Qdrant RAG assistant reaching 86% recall, 91%
+            precision and 86% RAG Triad scores, with automated evaluation and input/output guardrails
+            for toxicity, PII and out-of-scope queries.
+          </li>
+          <li>
+            <b>Matching Engine:</b> Built a price-time priority order matching engine (Red-Black Trees,
+            FIFO queues, HashMap lookup) supporting Market, Limit, IOC, FOK, Stop and OCO orders.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><b>Programming &amp; ML:</b> Python, C++, SQL, Pandas, NumPy, Scikit-learn, XGBoost, Random Forest</p>
+      <p><b>Deep Learning:</b> Neural Networks, RNN, LSTM, GRU, Transformers, Time-Series Forecasting</p>
+      <p><b>Reinforcement Learning:</b> PPO, Recurrent PPO, FinRL, Gymnasium</p>
+      <p><b>GenAI &amp; LLMs:</b> LangChain, LangGraph, RAG, Embeddings, Qdrant, Prompt Engineering</p>
+      <p><b>Fine-Tuning &amp; Evaluation:</b> LoRA, QLoRA, PEFT, Hugging Face, RAG Evaluation, Guardrails</p>
+      <p><b>Tools &amp; Infrastructure:</b> FastAPI, Node.js, PostgreSQL, MongoDB, Redis, Kafka, Docker, GitHub, AWS EC2</p>
+      <p>
+        <b>Coursework:</b> Machine Learning, Reinforcement Learning, Applied Forecasting Methods, Data
+        Structures &amp; Algorithms
+      </p>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p class="inline-list">
+        <span><b>English:</b> Fluent</span><span><b>Gujarati:</b> Native</span
+        ><span><b>Hindi:</b> Fluent</span>
+      </p>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <ul>
+        <li>Solved 700+ data structures and algorithms problems on LeetCode.</li>
+        <li>Secured a 98.98 percentile in JEE Main.</li>
+      </ul>
+    </section>
+  </body>
+</html>

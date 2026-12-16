@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Smit Limbasiya - Resume (Generative AI)</title>
+    <meta name="author" content="Smit Limbasiya" />
+    <link rel="stylesheet" href="resume.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Smit Limbasiya</h1>
+      <p class="contact">
+        <span>+91 6351943506</span><span class="sep">|</span
+        ><a href="mailto:smitlimbasiya24412@gmail.com">smitlimbasiya24412@gmail.com</a
+        ><span class="sep">|</span
+        ><a href="https://linkedin.com/in/smitlimbasiya">linkedin.com/in/smitlimbasiya</a
+        ><span class="sep">|</span
+        ><a href="https://github.com/SMIT-LIMBASIYA">github.com/SMIT-LIMBASIYA</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="profile">
+        B.Tech student in Information and Communication Technology with a strong interest in
+        Generative AI, full-stack development and machine learning. Builds LLM-powered
+        applications, from RAG pipelines and adaptive model routing to natural-language database
+        tools, with a focus on evaluation, safety and cost. Enjoys exploring emerging technologies
+        and turning them into scalable solutions for real-world problems.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row"><span class="title">Dhirubhai Ambani University</span><span>Gandhinagar, Gujarat</span></div>
+        <div class="row sub"><span>B.Tech in Information and Communication Technology</span><span>2023 – Present</span></div>
+      </div>
+      <div class="entry">
+        <div class="row"><span class="title">Aashadeep IIT (GHSEB)</span><span>Surat, Gujarat</span></div>
+        <div class="row sub"><span>Higher Secondary Education (Class XII)</span><span>2022 – 2023</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="title">NeuroRoute – Adaptive AI Inference Architecture</span>
+          <span class="links"
+            ><a href="https://neuroroute-api.smitlimbasiya.me/">Live</a
+            ><a href="https://github.com/SMIT-LIMBASIYA/NeuroRoute-Adaptive-AI-Inference-Architecture-for-a-Generic-Chatbot">GitHub</a></span
+          >
+        </div>
+        <div class="tech">Python, FastAPI, Redis, Qdrant, RAG, LLM Routing, Guardrails</div>
+        <ul>
+          <li>
+            <b>Adaptive Inference:</b> Built an adaptive RAG chatbot with Python and FastAPI that routes
+            each query through semantic caching, SQL lookup or document retrieval, choosing among
+            three LLM tiers to optimize cost and latency.
+          </li>
+          <li>
+            <b>Routing Architecture &amp; Evaluation:</b> Designed an 8-stage parallel pipeline with
+            guardrails, rule-based routing, Redis vector caching, user-scoped SQL and Qdrant retrieval
+            with reranking. Implemented confidence-based LLM escalation (0.70 threshold, up to two
+            retries), achieving 1.00 Recall@5, 0.96 MRR and 100% routing accuracy on a 35-question
+            golden dataset, backed by 130+ unit tests.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">CapitalUP – Real-Time Broker Trading Platform</span>
+          <span class="links"><a href="https://github.com/UTSKER/CapitalUp">GitHub</a></span>
+        </div>
+        <div class="tech">Node.js, Express.js, PostgreSQL, Redis, Apache Kafka, Docker, LangChain</div>
+        <ul>
+          <li>
+            <b>Full-Stack AI Trading Platform:</b> Built a full-stack AI trading platform with a
+            price-time priority order matching engine using Red-Black Trees and FIFO doubly linked
+            lists, and an event-driven backend using Redis Pub/Sub and Apache Kafka for real-time
+            order processing and low-latency client updates.
+          </li>
+          <li>
+            <b>RAG &amp; AI Safety:</b> Integrated a LangChain + Qdrant RAG pipeline achieving 89% recall,
+            92% precision and 85% RAG Triad scores; implemented RAG evaluation and input/output
+            guardrails that detect toxicity, PII and out-of-scope queries, while optimizing retrieval
+            and inference for latency and cost.
+          </li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="title">DBuddy – AI-Powered Database Management Tool</span>
+          <span class="links"><a href="https://github.com/pranshu05/BackendManager">GitHub</a></span>
+        </div>
+        <div class="tech">Python, Node.js, PostgreSQL, Gemini API, LangChain, LangGraph</div>
+        <ul>
+          <li>
+            <b>Natural Language to SQL:</b> Integrated an LLM with LangChain to turn plain-English
+            instructions into SQL and DDL, generate database schemas and explain query results
+            through an AI-powered database interface.
+          </li>
+          <li>
+            <b>Intelligent Data Generation:</b> Developed constraint-aware mock-data generation with
+            LangGraph that preserves foreign-key and unique-key relationships.
+          </li>
+          <li>
+            <b>Database Summarization:</b> Built an NLP-based feature that writes concise summaries of
+            user-created databases and their generated content.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><b>Generative AI &amp; LLMs:</b> LLMs, Prompt Engineering, Gemini API, LangChain, LangGraph, RAG, RAG Evaluation, Embeddings, Vector Databases</p>
+      <p><b>Programming &amp; Tools:</b> Python, C++, SQL, JavaScript, Git, GitHub, Postman</p>
+      <p><b>Backend &amp; APIs:</b> FastAPI, Node.js, Express.js, REST APIs, WebSockets</p>
+      <p><b>Machine Learning:</b> Scikit-learn, Pandas, NumPy, XGBoost, Feature Engineering, Model Evaluation</p>
+      <p><b>Deep Learning:</b> Neural Networks, RNN, LSTM, GRU, Transformers</p>
+      <p><b>Databases:</b> PostgreSQL, MongoDB, Redis, Qdrant</p>
+      <p><b>Cloud &amp; Deployment:</b> Docker, AWS EC2</p>
+      <p><b>AI-Assisted Development:</b> Codex, Claude, Antigravity, Cursor, GitHub Copilot, Z.ai</p>
+      <p>
+        <b>Coursework:</b> Machine Learning, Reinforcement Learning, Software Engineering, Data
+        Structures &amp; Algorithms
+      </p>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <ul>
+        <li>Solved 700+ data structures and algorithms problems on LeetCode.</li>
+        <li>Secured a 98.98 percentile in JEE Main.</li>
+      </ul>
+    </section>
+  </body>
+</html>
